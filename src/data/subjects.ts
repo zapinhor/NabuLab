@@ -392,6 +392,33 @@ export const subjects: SubjectInfo[] = [
   },
 
   {
+    id: "ti-programacao-web",
+    name: "Programação e Web (TI)",
+    area: "Concursos TI",
+    description:
+      "Lógica e algoritmos, estruturas de dados, orientação a objetos, Java, C#, PHP e Python, HTML, CSS e JavaScript, APIs REST, HTTP, Git e segurança no desenvolvimento.",
+    icon: "informatica",
+  },
+
+  {
+    id: "ti-governanca",
+    name: "Governança e Gestão de TI",
+    area: "Concursos TI",
+    description:
+      "Governança de TI, COBIT, ITIL 4 (incidentes, problemas, mudanças e SLA), PDTI, gestão de projetos, estudos de viabilidade, documentação, treinamento e contratos de TI.",
+    icon: "informatica",
+  },
+
+  {
+    id: "ti-nuvem-lgpd",
+    name: "Nuvem, Containers e LGPD (TI)",
+    area: "Concursos TI",
+    description:
+      "IaaS, PaaS e SaaS, modelos de nuvem, containers, Docker e Kubernetes, virtualização, microsserviços e serverless, LGPD (Lei 13.709/2018), ética e sigilo profissional.",
+    icon: "informatica",
+  },
+
+  {
     id: "legislacao-transito",
     name: "Legislação de Trânsito",
     area: "DETRAN",

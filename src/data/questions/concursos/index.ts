@@ -23,6 +23,9 @@ import { nocoesAdministracaoQuestions } from "@/data/questions/concursos/nocoes-
 import { tiBancoDadosQuestions } from "@/data/questions/concursos/ti-banco-dados-bank";
 import { tiRedesSegurancaQuestions } from "@/data/questions/concursos/ti-redes-seguranca-bank";
 import { tiEngenhariaSoftwareQuestions } from "@/data/questions/concursos/ti-engenharia-software-bank";
+import { tiProgramacaoWebQuestions } from "@/data/questions/concursos/ti-programacao-web-bank";
+import { tiGovernancaQuestions } from "@/data/questions/concursos/ti-governanca-bank";
+import { tiNuvemLgpdQuestions } from "@/data/questions/concursos/ti-nuvem-lgpd-bank";
 
 export const concursoQuestions: Question[] = [
   ...conhecimentosBancariosQuestions,
@@ -48,4 +51,7 @@ export const concursoQuestions: Question[] = [
   ...tiBancoDadosQuestions,
   ...tiRedesSegurancaQuestions,
   ...tiEngenhariaSoftwareQuestions,
+  ...tiProgramacaoWebQuestions,
+  ...tiGovernancaQuestions,
+  ...tiNuvemLgpdQuestions,
 ];
