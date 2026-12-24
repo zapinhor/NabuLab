@@ -27,7 +27,7 @@ const ALL_GUEST_TRACKS: GuestTrack[] = [
   { id: "linguagens", label: "Linguagens", hint: "Português, literatura e idiomas", icon: "portugues", subjects: byArea("Linguagens") },
   { id: "natureza", label: "Ciências da Natureza", hint: "Física, química e biologia", icon: "biologia", subjects: byArea("Ciências da Natureza") },
   { id: "humanas", label: "Ciências Humanas", hint: "História, geografia, filosofia e sociologia", icon: "historia", subjects: byArea("Ciências Humanas") },
-  { id: "concursos", label: "Concursos", hint: "Bancários, públicos, Correios e Petrobras", icon: "gestao-institucional", subjects: concursoSubjects.map((subject) => subject.id) },
+  { id: "concursos", label: "Concursos", hint: "Bancários, públicos, TI, Correios e Petrobras", icon: "gestao-institucional", subjects: concursoSubjects.map((subject) => subject.id) },
   { id: "oab", label: "OAB", hint: "1ª fase do Exame de Ordem", icon: "auditoria", subjects: oabSubjects.map((subject) => subject.id) },
   { id: "detran", label: "CNH (DETRAN)", hint: "Prova teórica: leis, placas, direção defensiva e socorros", icon: "atencao", subjects: detranSubjects.map((subject) => subject.id) },
 ];

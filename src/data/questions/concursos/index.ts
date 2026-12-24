@@ -20,6 +20,9 @@ import { direitosHumanosPolicialQuestions } from "@/data/questions/concursos/dir
 import { criminologiaQuestions } from "@/data/questions/concursos/criminologia-bank";
 import { nocoesLogisticaQuestions } from "@/data/questions/concursos/nocoes-logistica-bank";
 import { nocoesAdministracaoQuestions } from "@/data/questions/concursos/nocoes-administracao-bank";
+import { tiBancoDadosQuestions } from "@/data/questions/concursos/ti-banco-dados-bank";
+import { tiRedesSegurancaQuestions } from "@/data/questions/concursos/ti-redes-seguranca-bank";
+import { tiEngenhariaSoftwareQuestions } from "@/data/questions/concursos/ti-engenharia-software-bank";
 
 export const concursoQuestions: Question[] = [
   ...conhecimentosBancariosQuestions,
@@ -42,4 +45,7 @@ export const concursoQuestions: Question[] = [
   ...criminologiaQuestions,
   ...nocoesLogisticaQuestions,
   ...nocoesAdministracaoQuestions,
+  ...tiBancoDadosQuestions,
+  ...tiRedesSegurancaQuestions,
+  ...tiEngenhariaSoftwareQuestions,
 ];

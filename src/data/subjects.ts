@@ -365,6 +365,33 @@ export const subjects: SubjectInfo[] = [
   },
 
   {
+    id: "ti-banco-dados",
+    name: "Banco de Dados (TI)",
+    area: "Concursos TI",
+    description:
+      "Modelagem relacional, chaves, SQL (consultas, junções, agregações e subconsultas), normalização, transações ACID, índices, permissões e backup.",
+    icon: "informatica",
+  },
+
+  {
+    id: "ti-redes-seguranca",
+    name: "Redes e Segurança (TI)",
+    area: "Concursos TI",
+    description:
+      "Modelos OSI e TCP/IP, protocolos e portas, endereçamento IP e sub-redes, equipamentos, firewall e DMZ, criptografia, ataques, Linux e Windows Server e continuidade de serviços.",
+    icon: "informatica",
+  },
+
+  {
+    id: "ti-engenharia-software",
+    name: "Engenharia de Software (TI)",
+    area: "Concursos TI",
+    description:
+      "Ciclos de vida, Scrum e Kanban, requisitos, UML (casos de uso, classes, sequência e atividades), testes, manutenção corretiva, adaptativa e evolutiva, homologação e implantação.",
+    icon: "informatica",
+  },
+
+  {
     id: "legislacao-transito",
     name: "Legislação de Trânsito",
     area: "DETRAN",

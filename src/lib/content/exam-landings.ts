@@ -123,7 +123,7 @@ const COPY: LandingCopy[] = [
     path: "/simulado-concurso",
     guestTrack: "concursos",
     title: "Simulado para concursos grátis: bancários, Correios e polícia",
-    description: "Questões comentadas para concursos públicos e bancários: Constitucional, Administrativo, conhecimentos bancários, Lei 8.112 e mais. Comece sem cadastro.",
+    description: "Questões comentadas para concursos públicos, bancários e de TI: Constitucional, Administrativo, banco de dados, redes e mais. Comece sem cadastro.",
     eyebrow: "Concursos públicos e bancários",
     h1: "Simulado para concursos grátis com questões comentadas",
     intro: "Treine as matérias que mais caem em concursos públicos e bancários, entenda cada resposta e acompanhe em quais assuntos você está pronto.",
